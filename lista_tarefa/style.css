@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.conteiner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(107, 3, 91, 0.51);
+    width: 100%;
+    height: 100dvh;
+
+
+}
+
+.pesquisa {
+    margin-right: 695px;
+    margin-bottom: 20px;
+
+}
+
+.posi {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+.caixa {
+    display: flex;
+    min-height: 250px;
+    justify-content: center;
+    align-items: center;
+    background-color: pink;
+    width: 500px;
+    border: 3px solid purple;
+    border-radius: 15px;
+}
+
+.caixa2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: purple;
+    width: 500px;
+    border: 3px solid pink;
+    border-radius: 15px;
+}
+
+.inp {
+    width: 250px;
+    height: 25px;
+    border-radius: 10px;
+    border: 2px solid purple;
+}
+
+.botao {
+    width: 80px;
+    height: 25px;
+    background-color: purple;
+    border: 2px solid pink;
+    border-radius: 10px;
+    color: pink;
+    font-size: 15px;
+    font-weight: 300;
+}
+
+.botao:active {
+    transform: scale(0.9);
+}
+
+.lista {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.tarefa{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 30px;
+    margin-top: 20px;
+    width: 450px;
+    min-height: 30px;
+    border-radius: 5px;
+    background-color: rgba(207, 0, 207, 0.666);
+    padding: 5px;
+}
+
+.buts {
+    background-color: rgb(123, 0, 41);
+    color: white;
+    padding: 5px 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+
+}
+
+.buts:hover{
+    background-color: rgba(123, 0, 41, 0.605);
+    transform: scale(1.05);
+}
+
+.buts:active{
+    transform: scale(0.95);
+}
+
+.opcoes{
+    display: flex;
+    justify-content: end;
+    gap: 10px;
+    width: 100%;
+}
+
+.tarefa.feita{
+    background-color:rgba(255, 154, 171, 0.838) ;
+}

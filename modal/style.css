@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: linear-gradient(rgb(189, 0, 196), rgb(131, 0, 163), blue);
+    background-repeat: no-repeat;
+    width: 100dvw;
+    height: 100dvh;
+
+}
+
+.modal {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100dvw;
+    height: 100dvh;
+    background-color: rgba(0, 0, 0, 0.386);
+}
+
+.caixa {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: aliceblue;
+    width: 400px;
+    height: 300px;
+    border-radius: 15px;
+
+}
+
+.abrir {
+    width: 200px;
+    height: 50px;
+    margin-left: 650px;
+    margin-top: 300px;
+    border-radius: 15px;
+    border: none;
+    background-color: rgb(167, 135, 255);
+    color: aliceblue;
+    font-size: 20px;
+    transition: 2s;
+}
+
+.abrir:hover {
+    transform: rotateY(360deg);
+    transition: 2s;
+    background-color: rgb(55, 155, 255);
+}
